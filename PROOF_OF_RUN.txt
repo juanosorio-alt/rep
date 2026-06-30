@@ -1,0 +1,10 @@
+name                | foreground | background | contrast_ratio | normal_text_AA | large_text_AA | normal_text_AAA
+--------------------+------------+------------+----------------+----------------+---------------+----------------
+Black text on white | #000000    | #FFFFFF    | 21.00:1        | PASS           | PASS          | PASS           
+Light gray on white | #CCCCCC    | #FFFFFF    | 1.61:1         | FAIL           | FAIL          | FAIL           
+White on blue       | #FFFFFF    | #005FCC    | 5.98:1         | PASS           | PASS          | FAIL           
+Red on black        | #FF0000    | #000000    | 5.25:1         | PASS           | PASS          | FAIL           
+Dark gray on yellow | #333333    | #FFD500    | 8.89:1         | PASS           | PASS          | PASS           
+name                 | foreground | background | contrast_ratio | normal_text_AA | large_text_AA | normal_text_AAA
+---------------------+------------+------------+----------------+----------------+---------------+----------------
+White on blue button | #FFFFFF    | #005FCC    | 5.98:1         | PASS           | PASS          | FAIL           

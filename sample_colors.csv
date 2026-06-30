@@ -1,0 +1,6 @@
+name,foreground,background
+Black text on white,#000000,#FFFFFF
+Light gray on white,#CCCCCC,#FFFFFF
+White on blue,#FFFFFF,#005FCC
+Red on black,#FF0000,#000000
+Dark gray on yellow,#333333,#FFD500
